@@ -1,0 +1,3 @@
+# API Authentication and Authorization
+
+Authentication establishes who a caller is; authorization determines what that caller may do. Common API approaches include secure server-side sessions, OAuth 2.0 access tokens and signed JSON Web Tokens. Treat bearer tokens as secrets: transmit them over HTTPS, avoid putting them in URLs, keep their lifetime appropriate, and never log them. Authorization checks must run on the server for every protected resource and operation. Do not rely on hidden buttons or client-side route guards as security boundaries. Apply least privilege and validate token issuer, audience, signature and expiry. Return 401 when identity is absent or invalid and 403 when an authenticated user lacks permission.

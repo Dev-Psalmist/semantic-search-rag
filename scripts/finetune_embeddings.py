@@ -17,7 +17,7 @@ def main():
     parser.add_argument("--batch-size", type=int, default=8)
     args = parser.parse_args()
     try:
-        from sentence_transformers import SentenceTransformer, InputExample, losses
+        from sentence_transformers import InputExample, SentenceTransformer, losses
         from torch.utils.data import DataLoader
     except ImportError as exc:
         raise SystemExit("Install training dependencies: pip install -e '.[embeddings]' torch") from exc

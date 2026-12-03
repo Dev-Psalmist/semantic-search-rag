@@ -1,0 +1,3 @@
+Artificial intelligence systems use data and algorithms to perform tasks such as prediction, classification and language understanding. Machine learning is a field of AI in which models learn patterns from examples. Evaluation data should be separated from training data to measure generalisation.
+
+A retrieval-augmented generation system retrieves relevant external documents and provides them as context to a language model. Retrieval does not guarantee factual answers; the generated answer should be checked against its sources.

@@ -1,0 +1,3 @@
+# Application Caching Strategies
+
+Caching stores a previously computed result so later requests can be served faster or with less work. Common cache locations include browser caches, CDNs, reverse proxies, application memory and distributed stores such as Redis. A cache key must include every input that affects the result, including user or tenant identity when data is private. Time-to-live settings limit how long entries remain valid, but invalidation is difficult when underlying data changes. Cache-Control headers guide browser and intermediary behavior; private data should not be placed in shared caches. Measure hit rate, miss rate, latency and memory use. Do not cache sensitive or highly dynamic data without a clear consistency and security strategy.

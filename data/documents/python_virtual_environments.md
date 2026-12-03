@@ -1,0 +1,3 @@
+# Python Virtual Environments
+
+A Python virtual environment isolates a project's installed packages from operating system Python and other projects. Create one with python3 -m venv .venv, activate it with source .venv/bin/activate on Linux or macOS, and install packages using python -m pip. This binds pip to the active interpreter when several Python versions exist. Record reproducible dependencies in pyproject.toml or a requirements file. Do not commit .venv; add it to .gitignore. On externally managed Linux distributions, global package installation may be blocked by PEP 668. A virtual environment avoids administrator privileges and protects system-managed packages. Verify the active interpreter with which python and python --version.

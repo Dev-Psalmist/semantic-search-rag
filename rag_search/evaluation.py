@@ -35,7 +35,7 @@ def evaluate(index_dir: str, dataset_path: str, k: int = 5) -> dict:
         started = time.perf_counter()
         results = index.search(item["query"], top_k=k)
         latencies.append((time.perf_counter() - started) * 1000)
-        rankings[item["query"]] = [r.document.id for r in results]
+        rankings[item["query"]] = [Path(r.document.source).name for r in results]
     metrics = ranking_metrics(dataset, rankings, k)
     metrics.update({
         "queries": len(dataset),

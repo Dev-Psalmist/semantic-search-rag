@@ -1,0 +1,4 @@
+{"anchor":"How can I search semantically across documents?","positive":"Vector search represents text as numerical embedding vectors and ranks documents by cosine similarity."}
+{"anchor":"What is RAG used for?","positive":"A retrieval-augmented generation system retrieves relevant external documents and provides them as context to a language model."}
+{"anchor":"How do I measure retrieval quality?","positive":"Precision at k, recall at k and mean reciprocal rank evaluate the quality of ranked document retrieval."}
+{"anchor":"How should automated tests handle API dependencies?","positive":"Unit tests should replace embedding models and language model clients with deterministic fakes to avoid external network calls."}

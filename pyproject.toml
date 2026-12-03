@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-search-rag"
+version = "0.1.0"
+description = "A reproducible semantic search and retrieval-augmented generation reference project."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "python-dotenv>=1.0"]
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=3.0"]
+llm = ["openai>=1.30"]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+rag-search = "rag_search.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rag_search*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

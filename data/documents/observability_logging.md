@@ -1,0 +1,3 @@
+# Observability: Logs, Metrics and Traces
+
+Observability helps engineers understand a system's internal behavior from its outputs. Logs record individual events and should include timestamp, severity, request identifier and operation name. Metrics summarize behavior over time, including request rate, error rate, latency percentiles, queue depth and resource usage. Distributed traces connect spans across services to show where a request spends time. Use structured logs so systems can filter and aggregate fields reliably. Avoid logging passwords, access tokens, personal data or secrets. Correlate events with request or trace IDs, but avoid unbounded high-cardinality metric labels. Define alerts around user-visible reliability rather than every unusual event.

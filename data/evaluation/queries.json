@@ -22,5 +22,101 @@
     "relevant_ids": [
       "testing.md"
     ]
+  },
+  {
+    "query": "How should a Python repository separate application code and developer scripts?",
+    "relevant_ids": [
+      "python_project_structure.md"
+    ]
+  },
+  {
+    "query": "How do I isolate Python packages without sudo on Linux?",
+    "relevant_ids": [
+      "python_virtual_environments.md"
+    ]
+  },
+  {
+    "query": "Which HTTP method should partially update an API resource?",
+    "relevant_ids": [
+      "rest_api_design.md"
+    ]
+  },
+  {
+    "query": "What is the difference between authentication and authorization?",
+    "relevant_ids": [
+      "api_authentication.md"
+    ]
+  },
+  {
+    "query": "Where should production API keys and database passwords be stored?",
+    "relevant_ids": [
+      "environment_secrets.md"
+    ]
+  },
+  {
+    "query": "What is a safe Git feature branch workflow before merging?",
+    "relevant_ids": [
+      "git_workflow.md"
+    ]
+  },
+  {
+    "query": "How can pytest replace external network dependencies?",
+    "relevant_ids": [
+      "pytest_testing.md"
+    ]
+  },
+  {
+    "query": "What should a GitHub Actions CI pipeline run on a pull request?",
+    "relevant_ids": [
+      "continuous_integration.md"
+    ]
+  },
+  {
+    "query": "Why do TypeScript types not validate JSON received from an API?",
+    "relevant_ids": [
+      "typescript_types.md"
+    ]
+  },
+  {
+    "query": "How do Server Components differ from Client Components in Next.js?",
+    "relevant_ids": [
+      "nextjs_server_client_components.md"
+    ]
+  },
+  {
+    "query": "How does FastAPI validate request bodies with Pydantic?",
+    "relevant_ids": [
+      "fastapi_validation.md"
+    ]
+  },
+  {
+    "query": "How can a SQL index improve filtering and joins?",
+    "relevant_ids": [
+      "sql_indexes.md"
+    ]
+  },
+  {
+    "query": "Why should related database writes run inside a transaction?",
+    "relevant_ids": [
+      "sql_transactions.md"
+    ]
+  },
+  {
+    "query": "How can Docker multi-stage builds reduce final image size?",
+    "relevant_ids": [
+      "docker_containers.md"
+    ]
+  },
+  {
+    "query": "What are cache keys, TTL and Cache-Control headers?",
+    "relevant_ids": [
+      "caching_strategies.md"
+    ]
+  },
+  {
+    "query": "How do logs, metrics and traces help debug production issues?",
+    "relevant_ids": [
+      "observability_logging.md"
+    ]
   }
 ]

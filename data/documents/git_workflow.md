@@ -1,0 +1,3 @@
+# Git Branching and Collaboration Workflow
+
+Git records project history as commits and supports parallel work through branches. Keep main deployable and create short-lived feature branches for focused changes. Before editing, inspect git status and fetch or pull the latest remote changes. Make small commits with messages that describe the change. Review git diff before committing to catch unintended edits and secrets. Push the branch and open a pull request so automated checks and human review can run before merging. Resolve conflicts deliberately by understanding both sides. Use .gitignore for generated files, virtual environments, caches and local secrets. A useful workflow is status, pull, branch, edit, test, diff, commit and push.

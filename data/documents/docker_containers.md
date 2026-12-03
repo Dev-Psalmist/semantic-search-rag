@@ -1,0 +1,3 @@
+# Docker Containers
+
+Docker packages an application and its runtime dependencies into an image that can run as a container. A Dockerfile describes image construction through instructions such as FROM, WORKDIR, COPY, RUN, ENV and CMD. Use a small trusted base image, install only required dependencies, and order layers to take advantage of build caching. A .dockerignore file prevents local caches, virtual environments and secrets from entering the build context. Containers should run as a non-root user where possible and receive configuration at runtime rather than baking secrets into an image. Use multi-stage builds to keep compilers and build tools out of the final runtime image.

@@ -7,8 +7,8 @@ def test_ranking_metrics_known_values():
         {"q1": ["a", "b", "c"]},
         k=2,
     )
-    assert metrics["precision_at_k"] == 0.5
-    assert metrics["recall_at_k"] == 1.0
+    assert metrics["precision_at_2"] == 0.5
+    assert metrics["recall_at_2"] == 1.0
     assert metrics["mrr"] == 0.5
 
 

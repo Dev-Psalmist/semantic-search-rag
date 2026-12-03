@@ -1,0 +1,3 @@
+Vector search represents text as numerical embedding vectors. Similarity search compares a query vector with document vectors, commonly using cosine similarity. Embeddings from a trained sentence-transformer can capture semantic relationships that simple keyword matching misses.
+
+A vector index stores document vectors and metadata. A retrieval evaluation should measure whether relevant documents appear near the top of the ranked results. Precision at k is the fraction of the top k results that are relevant. Recall at k is the fraction of all known relevant documents retrieved in the top k. Mean reciprocal rank rewards systems that rank the first relevant result highly.

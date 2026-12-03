@@ -1,0 +1,3 @@
+# Testing Python Applications with Pytest
+
+Pytest discovers tests commonly named test_*.py and functions named test_*. Tests should verify observable behavior rather than implementation details. Use fixtures for reusable setup such as temporary directories, test clients and sample records. The tmp_path fixture provides an isolated filesystem location, while monkeypatch can replace environment variables, network clients or external dependencies. Parameterize tests when the same behavior must be checked across multiple inputs. Unit tests should be fast and deterministic. Avoid real network calls in ordinary unit tests by injecting dependencies or using fakes. Test success cases, invalid input, missing configuration and failure paths. Run the suite with python -m pytest.

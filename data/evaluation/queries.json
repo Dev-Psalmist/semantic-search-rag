@@ -118,5 +118,35 @@
     "relevant_ids": [
       "observability_logging.md"
     ]
+  },
+  {
+    "query": "What should be checked after deploying a web application to production?",
+    "relevant_ids": [
+      "deployment_environment.md"
+    ]
+  },
+  {
+    "query": "How should retrieval and answer generation be evaluated separately?",
+    "relevant_ids": [
+      "rag_retrieval_evaluation.md"
+    ]
+  },
+  {
+    "query": "When should approximate nearest neighbor search be used in a vector database?",
+    "relevant_ids": [
+      "vector_database_design.md"
+    ]
+  },
+  {
+    "query": "How does chunk size and overlap affect document retrieval?",
+    "relevant_ids": [
+      "document_chunking.md"
+    ]
+  },
+  {
+    "query": "How can webhook signature verification prevent replay and duplicate events?",
+    "relevant_ids": [
+      "secure_webhooks.md"
+    ]
   }
 ]

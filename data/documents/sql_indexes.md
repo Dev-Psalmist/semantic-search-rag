@@ -1,0 +1,3 @@
+# SQL Indexes and Query Performance
+
+A database index helps the database locate rows without scanning an entire table. Indexes are commonly useful on columns used in selective WHERE filters, joins and ordering operations. A composite index can support queries that filter by multiple columns, but column order matters because many database engines use the leftmost prefix. Indexes consume storage and add work to inserts, updates and deletes, so adding them indiscriminately can reduce write performance. Use EXPLAIN or the query planner to inspect execution. Measure representative workloads and check selectivity and actual execution time. Database-specific behavior differs, so verify plans on the actual engine and version.

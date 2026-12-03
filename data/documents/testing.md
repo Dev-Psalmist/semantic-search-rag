@@ -1,0 +1,3 @@
+A reliable machine learning evaluation uses a labelled query set with known relevant document identifiers. Benchmark results should report the dataset, embedding model, retrieval configuration and measurement environment. Latency should be measured separately from model generation so retrieval performance is not confused with language model response time.
+
+Unit tests should avoid external network calls. Embedding models and language model clients can be replaced with deterministic fakes. Continuous integration should install dependencies and run the offline test suite on every pull request.

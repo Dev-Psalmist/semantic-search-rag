@@ -1,0 +1,3 @@
+# Python Project Structure
+
+A maintainable Python application separates importable application code, tests, configuration, scripts and documentation. Keep reusable logic inside a package rather than hiding it in command-line scripts. Store project metadata and dependencies in pyproject.toml so a fresh environment can reproduce setup. Put automated tests in tests/ and developer utilities in scripts/. Avoid circular imports by arranging modules around clear responsibilities. Configuration should come from environment variables or explicit settings rather than hard-coded machine-specific paths. A README should explain installation, configuration, common commands, tests and known limitations. This structure makes code easier to test, package, review and deploy.

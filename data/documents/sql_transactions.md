@@ -1,0 +1,3 @@
+# SQL Transactions and Data Integrity
+
+A database transaction groups operations into a unit that should succeed or fail together. ACID describes atomicity, consistency, isolation and durability. COMMIT makes changes permanent, while ROLLBACK discards uncommitted changes. Use transactions when multiple writes must remain consistent, such as creating an order and reserving inventory. Constraints such as PRIMARY KEY, FOREIGN KEY, UNIQUE and CHECK enforce invariants at the database layer. Isolation levels control how concurrent transactions observe each other's work; stronger isolation can reduce anomalies but may increase locking or retry costs. Keep transactions short, handle deadlocks deliberately, and use parameterized queries to prevent SQL injection.

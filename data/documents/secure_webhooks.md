@@ -1,0 +1,3 @@
+# Secure Webhook Handling
+
+A webhook is an HTTP request sent by one service to notify another service about an event. Verify webhook signatures using the provider's documented algorithm and exact raw request body; parsing and reserializing JSON before verification can change the signed bytes. Reject stale timestamps when the provider includes them, and protect against replay attacks with event identifiers or idempotency records. Acknowledge valid events quickly and move slow processing to a durable background queue. Webhook delivery is commonly retried, so handlers must be idempotent and tolerate duplicate or out-of-order events. Validate event schemas, limit request size, use HTTPS and avoid logging secret signature headers.

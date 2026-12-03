@@ -13,7 +13,7 @@ def chunk_text(text: str, chunk_size: int = 180, overlap: int = 30) -> list[str]
     if not words:
         return []
     step = chunk_size - overlap
-    return [" ".join(words[i : i + chunk_size]) for i in range(0, len(words), step)]
+    chunks = []\n    for start in range(0, len(words), step):\n        chunks.append(" ".join(words[start : start + chunk_size]))\n        if start + chunk_size >= len(words):\n            break\n    return chunks
 
 
 def load_documents(directory: str | Path, chunk_size: int = 180, overlap: int = 30) -> list[Document]:

@@ -1,0 +1,26 @@
+[
+  {
+    "query": "What does retrieval augmented generation do?",
+    "relevant_ids": [
+      "ai_basics.md"
+    ]
+  },
+  {
+    "query": "How is cosine similarity used in vector search?",
+    "relevant_ids": [
+      "vector_search.md"
+    ]
+  },
+  {
+    "query": "Which metrics evaluate ranked document retrieval?",
+    "relevant_ids": [
+      "vector_search.md"
+    ]
+  },
+  {
+    "query": "How should an offline test suite avoid network calls?",
+    "relevant_ids": [
+      "testing.md"
+    ]
+  }
+]
